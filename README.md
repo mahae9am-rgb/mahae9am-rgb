@@ -1,93 +1,69 @@
-<h1 align="left" id="macropower-title">:wave: Hello I am Maha Essam Sakr</h1>
-<h3 align="left">I do SW/SR/Platform/DevOps Engineering things</h3>
+<h1 align="left" id="maha-title">:wave: Hello there! I'm Maha Essam Saqr</h1>
+<h3 align="left">Web Developer & Software Engineering Student</h3>
 
 <p align="left">
-  <a href="https://github.com/MacroPower/MacroPower"><img src="https://komarev.com/ghpvc/?username=macropower" alt="page views" /></a>
-  <a href="https://jacobcolvin.com"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fjacobcolvin.com"></a>
-  <a href="https://stackoverflow.com/users/4868262"><img alt="Stack Exchange reputation" src="https://img.shields.io/stackexchange/stackoverflow/r/4868262?color=orange&label=reputation&logo=stackoverflow"></a>
-  <a href="https://www.youtube.com/channel/UCZeubjnoztTC_RP_c4YOuYw"><img alt="YouTube Channel Views" src="https://img.shields.io/youtube/channel/views/UCZeubjnoztTC_RP_c4YOuYw?style=flat&logo=youtube"></a>
-  <a href="https://github.com/MacroPower?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/MacroPower?style=flat&logo=github"></a>
-  <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme"><img alt="Awesome" src="https://awesome.re/mentioned-badge.svg"></a>
+  <a href="https://github.com/mahae9am-rgb/mahae9am-rgb"><img src="https://komarev.com/ghpvc/?username=mahae9am-rgb" alt="page views" /></a>
+  <a href="https://github.com/mahae9am-rgb"><img src="https://img.shields.io/github/followers/mahae9am-rgb?style=flat&logo=github" alt="GitHub followers" /></a>
+  <a href="https://www.linkedin.com/in/maha-essam-sakr-a02032426/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:mahae9am@gmail.com"><img src="https://img.shields.io/badge/Email-mahae9am%40gmail.com-informational?style=flat&logo=gmail" alt="Email" /></a>
 </p>
 
-<a href="#macropower-title"><img src="https://raw.githubusercontent.com/MacroPower/github-stats-transparent/output/generated/overview.svg" alt="macropower" align="right" /></a>
+<a href="#maha-title"><img src="https://github-readme-stats.vercel.app/api?username=mahae9am-rgb&show_icons=true&theme=transparent" alt="Maha Essam Saqr GitHub Stats" align="right" /></a>
 
-- :office: &nbsp;I'm currently working at **[84.51°]**
-- :seedling: &nbsp;I’m currently working on my **[homelab]**
-- :speech_balloon: &nbsp;I like to talk about **K8s** and other **OSS**
-- :book: &nbsp;Learn more about my projects on my **[blog]**
-- :mailbox: &nbsp;Ask me anything on my **[issues page]**
-- :computer: &nbsp;Connect with me on **[LinkedIn]**
+- :computer:  I'm a **Web Developer** building responsive web applications and backend services
+- :seedling:  Currently working on **Web & Backend Projects** using **Node.js**, **JavaScript**, and **Redis**
+- :speech_balloon:  I like to talk about **Web Development**, **Backend Architecture**, and **Software Engineering**
+- :books:  Studying **Software Engineering** and turning coursework into practical projects
+- :mailbox:  Feel free to reach out on my **[GitHub Issues](https://github.com/mahae9am-rgb/mahae9am-rgb/issues)** or via **[Email](mailto:mahae9am@gmail.com)**
+- :link:  Connect with me on **[LinkedIn](https://www.linkedin.com/in/maha-essam-sakr-a02032426/)**
 
 <br>
 
-<h2 align="left" id="macropower-tech">Favorite Tech</h2>
+<h2 align="left" id="maha-tech">Favorite Tech</h2>
 
-> Tools, languages, and other things that I like to work with.
+> Tools, languages, and technologies I enjoy building with.
 
 <table>
   <tr>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/go-original.svg" width="48" height="48" alt="Golang" /></a>
-      <br>Go
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" /></a>
+      <br>JavaScript
     </td>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/kcl-icon-color.svg" width="48" height="48" alt="KCL" /></a>
-      <br>KCL
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/typescript-original.svg" width="48" height="48" alt="TypeScript" /></a>
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /></a>
       <br>TypeScript
     </td>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/kubernetes/icon/color/kubernetes-icon-color.svg" width="48" height="48" alt="Kubernetes" /></a>
-      <br>Kubernetes
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" /></a>
+      <br>Node.js
     </td>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/dagger.svg" width="48" height="48" alt="Dagger" /></a>
-      <br>Dagger
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" /></a>
+      <br>HTML5
     </td>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/nixos-original.svg" width="48" height="48" alt="Nix" /></a>
-      <br>Nix
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" /></a>
+      <br>CSS3
     </td>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/tmux.svg" width="48" height="48" alt="Tmux" /></a>
-      <br>tmux
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="48" height="48" alt="Redis" /></a>
+      <br>Redis
     </td>
     <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/neovim-original.svg" width="48" height="48" alt="Neovim" /></a>
-      <br>nvim
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" /></a>
+      <br>Git
+    </td>
+    <td align="center" width="96">
+      <a href="#maha-tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /></a>
+      <br>VS Code
     </td>
   </tr>
 </table>
 
-<h2 align="left">Coding Activity</h2>
+<h2 align="left">Highlights</h2>
 
-> Total logged open-source coding time since 2020-07-19. Updated every 1 hour.
+> Building clean, reliable web solutions and continuously sharpening my engineering skills.
 
-<!-- prettier-ignore-start -->
-<!-- START_SECTION:ascii_graph -->
+- :sparkles: **Full-Stack & Web Mindset:** Focused on clean code, APIs, caching, and practical problem solving.
+- :rocket: **Continuous Learning:** Actively building projects, exploring modern web tools, and refining backend workflows.
 
-```
-  2204.6 hr  ┤╭────────────────────────────────────────────────────────────────────────────────────────────────── 
-  2204.6 hr  ┤│                                                                                                   
-  2204.6 hr  ┤│                                                                                                   
-  2204.6 hr  ┤│                                                                                                   
-  2204.6 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.4 hr  ┤│                                                                                                   
-  2204.4 hr  ┼╯                                                                                                   
-             ┼─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────┤ 
-            -7d           -6d           -5d           -4d           -3d           -2d           -1d           now
-```
-
-<!-- END_SECTION:ascii_graph -->
-<!-- prettier-ignore-end -->
-
-<!-- links -->
