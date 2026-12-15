@@ -1,5 +1,5 @@
 <h1 align="left" id="maha-title">:wave: Hello there! I'm Maha Essam Saqr</h1>
-<h3 align="left">Web Developer & Software Engineering Student</h3>
+<h3 align="left">Web Developer & Software Engineering </h3>
 
 <p align="left">
   <a href="https://github.com/mahae9am-rgb/mahae9am-rgb"><img src="https://komarev.com/ghpvc/?username=mahae9am-rgb" alt="page views" /></a>
